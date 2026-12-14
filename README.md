@@ -50,4 +50,4 @@ npm run report        # open HTML report
 
 ## Author
 
-Oksana Martyniuk — QA Engineer (Manual + Automation) · [LinkedIn](https://linkedin.com/in/oksana-martyniuk)
+Oksana Martyniuk — QA Engineer (Manual + Automation) · [LinkedIn](https://www.linkedin.com/in/oksana-martyniuk-qa/)
